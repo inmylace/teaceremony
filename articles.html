@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путь Чая | Статьи о чайной культуре</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" aria-label="Основная навигация">
+            <div class="container nav-container">
+                <a href="index.html" class="logo" aria-label="Путь Чая - главная страница">Путь Чая</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                    <span class="visually-hidden">Меню</span>
+                </button>
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="index.html" class="nav-link" role="menuitem" aria-current="page" >Главная</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="history.html" class="nav-link" role="menuitem">История</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="tea-types.html" class="nav-link" role="menuitem" >Виды чая</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="articles.html" class="nav-link active" role="menuitem">Статьи</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="about.html" class="nav-link" role="menuitem">Об авторе</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="contact.html" class="nav-link" role="menuitem">Связь</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+    <header class="page-header" aria-labelledby="page-title">
+        <div class="container">
+            <h1 id="page-title" class="page-title">Статьи о чайной культуре</h1>
+            <p class="page-subtitle">Материалы для исследования и размышления</p>
+        </div>
+    </header>
+
+    <main class="section" id="main-content">
+        <div class="container">
+            <div class="articles-grid" role="list" aria-label="Список статей">
+                <article class="article-card" role="listitem">
+                    <div class="article-image">
+                        <img src="img/japanese-tradition1.jpeg" alt="Японская чайная церемония в традиционной чайной комнате" loading="lazy">
+                        <span class="article-category">Традиции</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">Философия японской чайной церемонии</h3>
+                        <p class="article-excerpt">Как концепции ваби-саби, ичи-го ичи-э и других японских эстетических принципов проявляются в ритуале тяною.</p>
+                        <div class="article-meta">
+                            <span><i class="far fa-calendar" aria-hidden="true"></i> 29 октября 2025</span>
+                            <span><i class="far fa-clock" aria-hidden="true"></i> 8 мин чтения</span>
+                        </div>
+                        <a href="article-japanese-philosophy.html" class="article-link">
+                            Читать статью
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="article-card" role="listitem">
+                    <div class="article-image">
+                        <img src="img/tea-season.jpeg" alt="Сезонный сбор чайных листьев на плантации" loading="lazy">
+                        <span class="article-category">Сезонность</span>
+                    </div>
+                    <div class="article-content">
+                        <h3 class="article-title">Весенний и осенний сбор: в чем разница?</h3>
+                        <p class="article-excerpt">Как время сбора чайного листа влияет на его вкусовые характеристики и почему первые сборы ценятся выше.</p>
+                        <div class="article-meta">
+                            <span><i class="far fa-calendar" aria-hidden="true"></i> 10 декабря 2025</span>
+                            <span><i class="far fa-clock" aria-hidden="true"></i> 9 мин чтения</span>
+                        </div>
+                        <a href="article-tea-seasons.html" class="article-link">
+                            Читать статью
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Путь Чая</a>
+                    <p>Искусство чайной церемонии в современном мире</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Подпишитесь на нас</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/teatherapy_tokyo?igsh=MTMxNmM5dG9wMTFlag==" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://pin.it/464c4oY6w" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="https://youtube.com/@artoftearu?si=dVxfk1I-g1yrWdDe" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Рассылка о чае</h4>
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Форма подписки на рассылку">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn-primary">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Путь Чая. Все права защищены.</p>
+                <a href="contact.html" class="footer-link">Свяжитесь с нами</a>
+            </div>
+        </div>
+    </footer> <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путь Чая | Искусство чайной церемонии</title>
+    <meta name="description" content="Откройте для себя мир гармонии, традиций и утонченного вкуса чайной церемонии">
+    <meta name="keywords" content="чай, чайная церемония, виды чая, история чая">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Основная навигация">
+            <div class="container nav-container">
+                <a href="index.html" class="logo" aria-label="Путь Чая - главная страница">Путь Чая</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                    <span class="visually-hidden">Меню</span>
+                </button>
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="index.html" class="nav-link active" role="menuitem" aria-current="page" >Главная</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="history.html" class="nav-link" role="menuitem">История</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="tea-types.html" class="nav-link" role="menuitem" >Виды чая</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="articles.html" class="nav-link" role="menuitem">Статьи</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="about.html" class="nav-link" role="menuitem">Об авторе</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="contact.html" class="nav-link" role="menuitem">Связь</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <h1 id="hero-title" class="hero-title">Искусство чайной церемонии</h1>
+                <p class="hero-subtitle">Откройте для себя мир гармонии, традиций и утонченного вкуса</p>
+                <a href="#intro" class="btn-primary">Начать путешествие</a>
+            </div>
+        </section>
+
+        <article id="intro" class="section intro-section">
+            <div class="container">
+                <header>
+                    <h2 class="section-title">Путь к гармонии</h2>
+                </header>
+                <div class="intro-content">
+                    <div class="intro-text">
+                        <p>Чайная церемония — это не просто процесс приготовления напитка. Это медитация, искусство и философия, объединенные в одном ритуале.</p>
+                        <p>На этом сайте мы исследуем древние традиции, современные интерпретации и глубинный смысл чайных церемоний разных культур.</p>
+                        <a href="history.html" class="btn-secondary">Узнать историю</a>
+                    </div>
+                    <figure class="intro-image">
+                        <img src="img/tea-ceremony-1.jpeg" alt ="Традиционная чайная церемония" loading="lazy">
+                        <figcaption class="visually-hidden"></figcaption>
+                    </figure>
+                </div>
+            </div>
+        </article>
+
+        <section class="section features-section" aria-labelledby="features-title">
+            <div class="container">
+                <h2 id="features-title" class="section-title">Исследуйте мир чая</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <h3>История</h3>
+                        <p>От древних традиций до современного искусства</p>
+                        <a href="history.html" class="feature-link">Подробнее <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true"><i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Виды чая</h3>
+                        <p>От зеленого до пуэра: разнообразие вкусов</p>
+                        <a href="tea-types.html" class="feature-link">Подробнее <span aria-hidden="true">→</span></a>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Статьи</h3>
+                        <p>Глубокие материалы о чайной культуре</p>
+                        <a href="articles.html" class="feature-link">Подробнее <span aria-hidden="true">→</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Путь Чая</a>
+                    <p>Искусство чайной церемонии в современном мире</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Подпишитесь на нас</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/teatherapy_tokyo?igsh=MTMxNmM5dG9wMTFlag==" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://pin.it/464c4oY6w" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="https://youtube.com/@artoftearu?si=dVxfk1I-g1yrWdDe" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Рассылка о чае</h4>
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Форма подписки на рассылку">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn-primary">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Путь Чая. Все права защищены.</p>
+                <a href="contact.html" class="footer-link">Свяжитесь с нами</a>
+            </div>
+        </div>
+    </footer> 
+    <script src="js/script.js"></script>
+</body>
+</html>

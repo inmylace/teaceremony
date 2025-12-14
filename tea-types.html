@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путь Чая | Виды чая</title>
+    <meta name="description" content="Подробный гид по всем видам чая: зеленый, черный, улун, белый, пуэр и желтый чай. Особенности вкуса, аромата и способы заваривания.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Основная навигация">
+            <div class="container nav-container">
+                <a href="index.html" class="logo" aria-label="Путь Чая - главная страница">Путь Чая</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                    <span class="visually-hidden">Меню</span>
+                </button>
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="index.html" class="nav-link" role="menuitem">Главная</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="history.html" class="nav-link" role="menuitem">История</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="tea-types.html" class="nav-link active" role="menuitem" aria-current="page">Виды чая</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="articles.html" class="nav-link" role="menuitem">Статьи</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="about.html" class="nav-link" role="menuitem">Об авторе</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="contact.html" class="nav-link" role="menuitem">Связь</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main id="main-content">
+        <!-- Заголовок страницы -->
+        <header class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title" class="page-title">Виды чая</h1>
+                <p class="page-subtitle">От зеленого до темного: разнообразие вкусов и ароматов</p>
+            </div>
+        </header>
+
+        <!-- Секция с видами чая -->
+        <section class="section" aria-labelledby="tea-types-intro">
+            <div class="container">
+                <div class="tea-types-intro">
+                    <p id="tea-types-intro">Все чаи происходят из одного растения — Camellia sinensis, но разные методы обработки создают уникальные виды с характерными вкусами, ароматами и свойствами.</p>
+                </div>
+                
+                <div class="tea-types-grid" role="list" aria-label="Список видов чая">
+                    <!-- Зеленый чай -->
+                    <article class="tea-type-card" aria-labelledby="green-tea">
+                        <div class="tea-color green" aria-hidden="true"></div>
+                        <h3 id="green-tea" class="tea-type-title">Зеленый чай</h3>
+                        <p>Минимальная обработка сохраняет натуральные антиоксиданты. Вкус: свежий, травянистый, иногда с цветочными нотами.</p>
+                        <div class="tea-examples" aria-label="Примеры сортов зеленого чая">
+                            <span class="tea-example">Сенча</span>
+                            <span class="tea-example">Лунцзин</span>
+                            <span class="tea-example">Гёкуро</span>
+                        </div>
+                    </article>
+                    
+                    <article class="tea-type-card" aria-labelledby="black-tea">
+                        <div class="tea-color black" aria-hidden="true"></div>
+                        <h3 id="black-tea" class="tea-type-title">Черный чай</h3>
+                        <p>Полная ферментация дает насыщенный вкус и темный настой. Богат теафлавинами.</p>
+                        <div class="tea-examples" aria-label="Примеры сортов черного чая">
+                            <span class="tea-example">Ассам</span>
+                            <span class="tea-example">Дарджилинг</span>
+                            <span class="tea-example">Кимун</span>
+                        </div>
+                    </article>
+                    
+                    <article class="tea-type-card" aria-labelledby="oolong-tea">
+                        <div class="tea-color oolong" aria-hidden="true"></div>
+                        <h3 id="oolong-tea" class="tea-type-title">Улун</h3>
+                        <p>Частичная ферментация создает сложный вкусовой профиль между зеленым и черным чаем.</p>
+                        <div class="tea-examples" aria-label="Примеры сортов улуна">
+                            <span class="tea-example">Те Гуань Инь</span>
+                            <span class="tea-example">Да Хун Пао</span>
+                            <span class="tea-example">Алишань</span>
+                        </div>
+                    </article>
+                    
+                    <article class="tea-type-card" aria-labelledby="white-tea">
+                        <div class="tea-color white" aria-hidden="true"></div>
+                        <h3 id="white-tea" class="tea-type-title">Белый чай</h3>
+                        <p>Самый нежный чай из молодых почек с минимальной обработкой. Вкус тонкий, сладковатый.</p>
+                        <div class="tea-examples" aria-label="Примеры сортов белого чая">
+                            <span class="tea-example">Бай Хао Инь Чжэнь</span>
+                            <span class="tea-example">Шоу Мэй</span>
+                        </div>
+                    </article>
+                    
+                    <article class="tea-type-card" aria-labelledby="pu-erh-tea">
+                        <div class="tea-color pu-erh" aria-hidden="true"></div>
+                        <h3 id="pu-erh-tea" class="tea-type-title">Пуэр</h3>
+                        <p>Постферментированный чай, который со временем улучшает свои качества. Землистый, глубокий вкус.</p>
+                        <div class="tea-examples" aria-label="Примеры типов пуэра">
+                            <span class="tea-example">Шен Пуэр</span>
+                            <span class="tea-example">Шу Пуэр</span>
+                        </div>
+                    </article>
+                    
+                    <!-- Желтый чай -->
+                    <article class="tea-type-card" aria-labelledby="yellow-tea">
+                        <div class="tea-color yellow" aria-hidden="true"></div>
+                        <h3 id="yellow-tea" class="tea-type-title">Желтый чай</h3>
+                        <p>Редкий вид с особым процессом томления. Обладает мягким, округлым вкусом без горечи.</p>
+                        <div class="tea-examples" aria-label="Примеры сортов желтого чая">
+                            <span class="tea-example">Цзюнь Шань Инь Чжэнь</span>
+                            <span class="tea-example">Хошань Хуан Я</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light" aria-labelledby="brewing-title">
+            <div class="container">
+                <h2 id="brewing-title" class="section-title">Рекомендации по завариванию</h2>
+                <div class="brewing-tips" role="list" aria-label="Советы по завариванию чая">
+                    <article class="brewing-tip" aria-labelledby="temperature-tip">
+                        <i class="fas fa-thermometer-half" aria-hidden="true"></i>
+                        <h3 id="temperature-tip">Температура воды</h3>
+                        <p>Зеленый чай: 70-80°C<br>
+                        Черный чай: 90-100°C<br>
+                        Улун: 85-95°C</p>
+                    </article>
+                    
+                    <article class="brewing-tip" aria-labelledby="time-tip">
+                        <i class="fas fa-hourglass-half" aria-hidden="true"></i>
+                        <h3 id="time-tip">Время заваривания</h3>
+                        <p>Зеленый: 1-3 минуты<br>
+                        Черный: 3-5 минут<br>
+                        Улун: 2-4 минуты</p>
+                    </article>
+                    
+                    <article class="brewing-tip" aria-labelledby="proportions-tip">
+                        <i class="fas fa-weight" aria-hidden="true"></i>
+                        <h3 id="proportions-tip">Пропорции</h3>
+                        <p>Обычно 1 чайная ложка<br>
+                        на 200 мл воды.<br>
+                        Для улунов — больше листа.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Путь Чая</a>
+                    <p>Искусство чайной церемонии в современном мире</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Подпишитесь на нас</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/teatherapy_tokyo?igsh=MTMxNmM5dG9wMTFlag==" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://pin.it/464c4oY6w" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="https://youtube.com/@artoftearu?si=dVxfk1I-g1yrWdDe" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Рассылка о чае</h4>
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Форма подписки на рассылку">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn-primary">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Путь Чая. Все права защищены.</p>
+                <a href="contact.html" class="footer-link">Свяжитесь с нами</a>
+            </div>
+        </div>
+    </footer> <script src="js/script.js"></script>
+</body>
+</html>

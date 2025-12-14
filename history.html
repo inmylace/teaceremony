@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Путь Чая | История</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" aria-label="Основная навигация">
+            <div class="container nav-container">
+                <a href="index.html" class="logo" aria-label="Путь Чая - главная страница">Путь Чая</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                    <span class="visually-hidden">Меню</span>
+                </button>
+                <ul class="nav-menu" id="navMenu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="index.html" class="nav-link active" role="menuitem" aria-current="page" >Главная</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="history.html" class="nav-link" role="menuitem">История</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="tea-types.html" class="nav-link" role="menuitem" >Виды чая</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="articles.html" class="nav-link" role="menuitem">Статьи</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="about.html" class="nav-link" role="menuitem">Об авторе</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="contact.html" class="nav-link" role="menuitem">Связь</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    
+    <header class="page-header" aria-labelledby="page-title">
+        <div class="container">
+            <h1 id="page-title" class="page-title">История чайных церемоний</h1>
+            <p class="page-subtitle">От древних традиций к современному искусству</p>
+        </div>
+    </header>
+
+    <section class="section" aria-labelledby="timeline-title">
+        <div class="container">
+            <h2 id="timeline-title" class="visually-hidden"></h2>
+            <div class="history-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Рождение традиции в Китае</h3>
+                        <p>Чайные церемонии зародились в Китае во времена династии Тан. Лу Юй, автор "Канона чая", систематизировал процесс приготовления и употребления чая.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Распространение в Японию</h3>
+                        <p>Буддийские монахи привезли чай и традиции его приготовления в Японию, где они трансформировались в уникальное искусство — тяною.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Сэн-но Рикю и ваби-саби</h3>
+                        <p>Мастер Сэн-но Рикю формализовал принципы японской чайной церемонии, основанные на концепциях ваби (простота) и саби (изысканная скромность).</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Глобализация чайной культуры</h3>
+                        <p>Чайные традиции распространились по всему миру, адаптируясь к местным культурам и порождая новые формы чайных церемоний.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section bg-light" aria-labelledby="traditions-title">
+        <div class="container">
+            <h2 id="traditions-title" class="section-title">Культурные традиции</h2>
+            <div class="traditions-grid">
+                <div class="tradition-card">
+                    <img src="img/chinese-tradition.jpeg" alt="Китайская чайная церемония гунфу-ча" loading="lazy">
+                    <h3>Китайская гунфу-ча</h3>
+                    <p>Искусство приготовления чая, где важны каждое движение и деталь.</p>
+                </div>
+                <div class="tradition-card">
+                <img src="img/japanese-tradition.jpeg" alt="Японская чайная церемония тяною" loading="lazy">
+                    <h3>Японская тяною</h3>
+                    <p>Духовная практика, объединяющая эстетику, этикет и философию.</p>
+                </div>
+                <div class="tradition-card">
+                    <img src="img/english-tea.jpeg" alt="Английское чаепитие с чайным сервизом" loading="lazy">
+                    <h3>Английское чаепитие</h3>
+                    <p>Социальная традиция с акцентом на общение и изысканные угощения.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Путь Чая</a>
+                    <p>Искусство чайной церемонии в современном мире</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Подпишитесь на нас</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/teatherapy_tokyo?igsh=MTMxNmM5dG9wMTFlag==" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://pin.it/464c4oY6w" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">
+                            <i class="fab fa-pinterest"></i>
+                        </a>
+                        <a href="https://youtube.com/@artoftearu?si=dVxfk1I-g1yrWdDe" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Рассылка о чае</h4>
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Форма подписки на рассылку">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn-primary">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Путь Чая. Все права защищены.</p>
+                <a href="contact.html" class="footer-link">Свяжитесь с нами</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
